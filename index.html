@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎓 College Event Hub</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#about">About</a></li>
+                <li class="auth-link"><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to College Event Management</h1>
+            <p>Discover, Register, and Manage College Events Effortlessly</p>
+            <a href="#events" class="btn btn-primary">Explore Events</a>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events-section">
+        <div class="container">
+            <h2>Upcoming Events</h2>
+            
+            <div class="filter-bar">
+                <input type="text" id="searchInput" placeholder="Search events..." class="search-box">
+                <select id="categoryFilter" class="filter-select">
+                    <option value="">All Categories</option>
+                    <option value="workshop">Workshop</option>
+                    <option value="sports">Sports</option>
+                    <option value="cultural">Cultural</option>
+                    <option value="seminar">Seminar</option>
+                    <option value="career">Career</option>
+                </select>
+            </div>
+
+            <div class="events-grid" id="eventsContainer">
+                <!-- Events will be loaded here by JavaScript -->
+                <div class="event-card">
+                    <div class="event-header">
+                        <h3>Technical Workshop: Web Development</h3>
+                        <span class="category-badge workshop">Workshop</span>
+                    </div>
+                    <div class="event-details">
+                        <p><strong>📅 Date:</strong> June 20, 2026</p>
+                        <p><strong>🕐 Time:</strong> 10:00 AM</p>
+                        <p><strong>📍 Location:</strong> Auditorium A</p>
+                        <p><strong>👥 Capacity:</strong> 45/100 registered</p>
+                    </div>
+                    <p class="event-description">Learn modern web development practices and frameworks including HTML5, CSS3, JavaScript, and React.</p>
+                    <button class="btn btn-register">Register Now</button>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-header">
+                        <h3>Annual Sports Day</h3>
+                        <span class="category-badge sports">Sports</span>
+                    </div>
+                    <div class="event-details">
+                        <p><strong>📅 Date:</strong> July 5, 2026</p>
+                        <p><strong>🕐 Time:</strong> 08:00 AM</p>
+                        <p><strong>📍 Location:</strong> Sports Ground</p>
+                        <p><strong>👥 Capacity:</strong> 120/500 registered</p>
+                    </div>
+                    <p class="event-description">Inter-college sports competition featuring cricket, badminton, football, and track events.</p>
+                    <button class="btn btn-register">Register Now</button>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-header">
+                        <h3>Cultural Fest 2026</h3>
+                        <span class="category-badge cultural">Cultural</span>
+                    </div>
+                    <div class="event-details">
+                        <p><strong>📅 Date:</strong> July 15, 2026</p>
+                        <p><strong>🕐 Time:</strong> 06:00 PM</p>
+                        <p><strong>📍 Location:</strong> Main Campus</p>
+                        <p><strong>👥 Capacity:</strong> 89/300 registered</p>
+                    </div>
+                    <p class="event-description">Celebration of diverse cultures with music, dance performances, food, and art exhibitions.</p>
+                    <button class="btn btn-register">Register Now</button>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-header">
+                        <h3>Data Science Seminar</h3>
+                        <span class="category-badge seminar">Seminar</span>
+                    </div>
+                    <div class="event-details">
+                        <p><strong>📅 Date:</strong> June 25, 2026</p>
+                        <p><strong>🕐 Time:</strong> 02:00 PM</p>
+                        <p><strong>📍 Location:</strong> Room 201</p>
+                        <p><strong>👥 Capacity:</strong> 35/80 registered</p>
+                    </div>
+                    <p class="event-description">Introduction to AI and Machine Learning with practical demonstrations by industry experts.</p>
+                    <button class="btn btn-register">Register Now</button>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-header">
+                        <h3>Career Orientation Program</h3>
+                        <span class="category-badge career">Career</span>
+                    </div>
+                    <div class="event-details">
+                        <p><strong>📅 Date:</strong> July 1, 2026</p>
+                        <p><strong>🕐 Time:</strong> 10:00 AM</p>
+                        <p><strong>📍 Location:</strong> Auditorium B</p>
+                        <p><strong>👥 Capacity:</strong> 67/200 registered</p>
+                    </div>
+                    <p class="event-description">Interaction with industry professionals for career guidance and recruitment opportunities.</p>
+                    <button class="btn btn-register">Register Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="dashboard-section">
+        <div class="container">
+            <h2>Event Statistics Dashboard</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Total Events</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">356</div>
+                    <div class="stat-label">Total Registrations</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4.5</div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Avg. Attendance</div>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h3>Most Popular Events</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Event Name</th>
+                                <th>Registrations</th>
+                                <th>Capacity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Annual Sports Day</td>
+                                <td>120</td>
+                                <td>500</td>
+                            </tr>
+                            <tr>
+                                <td>Cultural Fest 2026</td>
+                                <td>89</td>
+                                <td>300</td>
+                            </tr>
+                            <tr>
+                                <td>Career Orientation</td>
+                                <td>67</td>
+                                <td>200</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Event Status Overview</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Status</th>
+                                <th>Count</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Upcoming</td>
+                                <td>5</td>
+                            </tr>
+                            <tr>
+                                <td>Ongoing</td>
+                                <td>0</td>
+                            </tr>
+                            <tr>
+                                <td>Completed</td>
+                                <td>0</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About College Event Management System</h2>
+            <div class="about-content">
+                <p>The College Event Management System is a comprehensive platform designed to streamline event organization and student participation in college activities.</p>
+                <h3>Key Features:</h3>
+                <ul>
+                    <li>✅ Easy event discovery and registration</li>
+                    <li>✅ Real-time capacity tracking</li>
+                    <li>✅ User feedback and ratings system</li>
+                    <li>✅ Event announcements and updates</li>
+                    <li>✅ Comprehensive analytics and reporting</li>
+                    <li>✅ Role-based access control</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 College Event Management System. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
